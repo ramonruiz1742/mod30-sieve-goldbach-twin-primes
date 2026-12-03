@@ -49,7 +49,7 @@ $$C_0 = \sum_{p > 5} \frac{1}{(p - 1)^2} \approx 0.062565$$
 
 * **Invariant Asymptotic Separation:** $k_{ax} - k_{jx}$ occupies $C_0 \approx 6.26\%$ of the available gap $k_{ax} - k_{0x}$, preserving a $1 - C_0 \approx 93.74\%$ survival margin above $k_{0x}$ and asymptotic dominance $(k_{ax} - k_{0x}) > 15(k_{ax} - k_{jx})$.
 * **Per-Channel Scaling Factor:** $\dfrac{(1 - C_0) \cdot 3.75^2}{30} \approx 0.439423$.
-* **Twin Primes (3 canonical channels in $\mathcal{R}_{30}^* = \{7,11,13,17,19,23,29,31\}$):** $3 \times 0.439423 \approx 1.3183 \approx 2C_2$ (relative discrepancy: $-0.15\%$).
+* **Twin Primes (3 canonical channels in $\mathcal{R}_{30}^* = \{7, 11, 13, 17, 19, 23, 29, 31\}$):** $3 \times 0.439423 \approx 1.3183 \approx 2C_2$ (relative discrepancy: $-0.15\%$).
 * **Goldbach Minimal Class ($N_{AB}(x) = 1.5$):** $1.5 \times 0.439423 \approx 0.6591 \approx C_2$ (relative discrepancy: $-0.15\%$).
 
 ---
